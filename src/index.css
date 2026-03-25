@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+
+    --color-accBG1: #f7f6f9;
+    --color-accBG2: #f9fbfc;
+    --color-accPurple1: #eeebfb;
+    --color-accPurple2: #4730d9;
+    --color-accGreen1: #d1f9e5;
+    --color-accGreen2: #118a5f;
+    --color-accBlue1: #d9ebfe;
+    --color-accBlue2: #1e5dd3;
+    --color-accYellow1: #fdefda;
+    --color-accYellow2: #d07708;
+
+    --color-accDarkBG1: #252526 ;
+    --color-accDarkBG2: #2d2d30 ;
+    --color-accDarkText: #788aef ;
+
+
+    --font-Rubik: "Rubik", serif;
+}
