@@ -60,7 +60,7 @@ function Login() {
         <h1 className="text-3xl font-bold dark:text-white transition-colors duration-300 ease-in-out">Welcome Back</h1>
         <p className="text-gray-400">Please enter your details to sign in</p>
         <form onSubmit={handleLogin} className="w-full flex flex-col gap-4">
-          {incorrect && <p className="text-red-500 font-semibold self-center">Incorrect Email or Password</p>}
+          {incorrect && <p className="text-red-500 font-semibold self-center italic">Incorrect Email or Password</p>}
           <div className="flex flex-col gap-1 w-ful">
             <label htmlFor="email" className="font-semibold dark:text-white transition-colors duration-300 ease-in-out">
               Email
