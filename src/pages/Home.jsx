@@ -5,6 +5,13 @@ import InfoCards from "../components/InfoCards";
 import ProfileSettings from "../components/ProfileSettings";
 import { useAuth } from "../context/AuthContext";
 
+/**
+ * Function: Home
+ * Purpose: Shows the Home page after login
+ * @param {null}
+ * @returns {object} React object
+ */
+
 function Home() {
   const {user} = useAuth();
   

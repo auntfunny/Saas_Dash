@@ -3,8 +3,23 @@ import { useAuth } from "../context/AuthContext";
 import DarkModeToggle from "./DarkModeToggle";
 import SimpleSlider from "./SimpleSlider";
 
+/**
+ * Function: AppPreferences
+ * Purpose: Shows the preference box
+ * @param {null}
+ * @returns {object} React object
+ */
+
 function AppPreferences() {
   const { user, setUser } = useAuth();
+
+  /**
+   * Function: handlePreferenceChange
+   * Purpose: changes user key value and saves to local storage
+   * @param {string} key
+   * @param {string} value
+   * @returns {object} React object
+   */
 
   const handlePreferenceChange = (key, value) => {
     const changedUser = { ...user, [key]: value };
@@ -12,17 +27,22 @@ function AppPreferences() {
     localStorage.setItem("currentUser", JSON.stringify(changedUser));
   };
 
+  //Passes key and value for darkmode to handlePreferenceChange
   const handleDarkMode = (event) => {
     handlePreferenceChange("darkMode", event.target.checked);
   };
 
+  //Passes key and value for language to handlePreferenceChange
   const handleLanguage = (event) => {
     handlePreferenceChange("language", event.target.value);
   };
+
+  //Passes key and value for notifications to handlePreferenceChange
   const handleNotifications = (event) => {
-    handlePreferenceChange("notifications", event.target.value);
+    handlePreferenceChange("notifications", event.target.checked);
   };
 
+  //Changes all preferrence to default, changes user, and saves to local
   const resetPreferences = () => {
     const changedUser = {
       ...user,
@@ -34,6 +54,7 @@ function AppPreferences() {
     localStorage.setItem("currentUser", JSON.stringify(changedUser));
   };
 
+  //Change darkmode every time it is updated in user
   useEffect(() => {
     const html = document.querySelector("#html");
     if (user.darkMode) {

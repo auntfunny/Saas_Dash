@@ -1,3 +1,10 @@
+/**
+ * Function: DarkModeToggle
+ * Purpose: shows toggle for darkmode setting
+ * @param {object} props {darkmode, handleDarkMode}
+ * @returns {object} React object
+ */
+
 function DarkModeToggle({ darkmode, handleDarkMode }) {
   return (
     <label htmlFor="darkMode" className="hover:cursor-pointer">

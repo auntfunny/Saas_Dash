@@ -1,3 +1,10 @@
+/**
+ * Function: Footer
+ * Purpose: Shows the Footer
+ * @param {null}
+ * @returns {object} React object
+ */
+
 function Footer() {
   return (
     <div className="sticky bottom-0 md:static flex justify-center items-center w-full h-20 bg-white border-t-2 border-gray-200 dark:bg-accDarkBG1 dark:border-gray-700 transition-colors duration-300 ease-in-out">

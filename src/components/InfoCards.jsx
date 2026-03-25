@@ -1,5 +1,12 @@
 import { useAuth } from "../context/AuthContext";
 
+/**
+ * Function: InfoCards
+ * Purpose: Shows info cards of user data
+ * @param {null}
+ * @returns {object} React object
+ */
+
 function InfoCards() {
   const { user } = useAuth();
   return (

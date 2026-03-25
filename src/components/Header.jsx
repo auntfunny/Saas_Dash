@@ -1,5 +1,12 @@
 import { useAuth } from "../context/AuthContext";
 
+/**
+ * Function: Header
+ * Purpose: Shows Header on page
+ * @param {null} 
+ * @returns {object} React object
+ */
+
 function Header() {
   const {user, logout} = useAuth();
 

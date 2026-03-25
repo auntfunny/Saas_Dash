@@ -2,15 +2,30 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
+/**
+ * Function: Login
+ * Purpose: Shows the login page before sign in
+ * @param {null}
+ * @returns {object} React object
+ */
+
 function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const [incorrect, setIncorrect] = useState(false);
   const navigate = useNavigate();
   const { setUser, login} = useAuth();
 
+  //Toggles password input type
   const togglePassword = () => {
     setShowPassword(!showPassword);
   };
+
+  /**
+ * Function: handleLogin
+ * Purpose: Handles a login submit and sets user or sets incorrect
+ * @param {event} event
+ * @returns {null}
+ */
 
   const handleLogin = (event) => {
     event.preventDefault();

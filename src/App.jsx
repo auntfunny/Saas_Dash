@@ -4,6 +4,13 @@ import Login from "./pages/Login";
 import ProtectedRoute from "./Routes/ProtectedRoute";
 import LoggedInRoute from "./Routes/LoggedInRoute";
 
+/**
+ * Function: App
+ * Purpose: Shows all of the app and maneges Routes
+ * @param {null}
+ * @returns {object} React object
+ */
+
 function App() {
   return (
     <div className="font-Rubik">

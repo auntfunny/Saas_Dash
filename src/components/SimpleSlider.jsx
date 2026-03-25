@@ -1,3 +1,10 @@
+/**
+ * Function: SimpleSlider
+ * Purpose: Shows a simple slider input
+ * @param {object} props {checked, handleNotifications}
+ * @returns {object} React object
+ */
+
 function SimpleSlider({ checked, handleNotifications }) {
   return (
     <label

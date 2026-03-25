@@ -1,8 +1,16 @@
 import { useAuth } from "../context/AuthContext";
 
+/**
+ * Function: ProfileSettings
+ * Purpose: Shows Profile settings box
+ * @param {null}
+ * @returns {object} React object
+ */
+
 function ProfileSettings() {
   const { user, setUser } = useAuth();
 
+  //Changes user Full Name when a form is submitted
   const handleSubmit = (event) => {
     event.preventDefault();
     const formData = new FormData(event.target);
